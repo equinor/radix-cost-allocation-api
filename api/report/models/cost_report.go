@@ -14,7 +14,7 @@ import (
 const (
 	companyCode          = "1200"
 	generalLedgerAccount = "6541001"
-	documentHeader       = "Omnia Radix"
+	documentHeader       = "Radix"
 )
 
 // CostReport contains information to be exported to a CSV report
